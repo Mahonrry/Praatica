@@ -1,0 +1,16 @@
+# Praatica runtime dependencies. The Windows launcher (Iniciar Praatica.bat)
+# and the macOS/Linux launcher (iniciar.sh) use this file.
+#
+# These versions are pinned to the combination tested for Praatica.
+# Target Python 3.10 through 3.14 on macOS (Intel or Apple silicon) and
+# Windows or Linux (Intel or AMD). Windows on ARM uses x64 Python.
+# Linux on ARM is currently unsupported.
+
+praat-parselmouth==0.4.7      # Praat analysis engine
+PySide6-Essentials==6.11.2    # Qt desktop interface
+sounddevice==0.5.6            # Microphone and speaker I/O via PortAudio
+imageio-ffmpeg==0.6.0         # Bundled FFmpeg for audio and video input
+
+# Python 3.10 and 3.11 require the earlier NumPy pin.
+numpy==2.5.3; python_version >= "3.12"
+numpy==2.2.6; python_version < "3.12"
